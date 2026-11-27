@@ -1,0 +1,5 @@
+automaticfsm.c:30:12:getTime	16	static
+automaticfsm.c:70:6:startNormal	8	static
+automaticfsm.c:100:6:stopNormal	8	static
+automaticfsm.c:111:13:runRoad	16	static
+automaticfsm.c:139:6:fsm_automatic_run	8	static

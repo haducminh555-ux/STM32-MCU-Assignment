@@ -1,0 +1,6 @@
+manualfsm.c:14:12:getValueOfMode	4	static
+manualfsm.c:24:13:decreaseTemp	16	static
+manualfsm.c:35:13:increaseTemp	16	static
+manualfsm.c:48:13:clearButtons	16	static
+manualfsm.c:53:6:fsm_mode_run	8	static
+manualfsm.c:106:6:fsm_manual_run	16	static

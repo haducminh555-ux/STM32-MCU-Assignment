@@ -1,0 +1,2 @@
+traffic_light.c:5:13:setLight	24	static
+traffic_light.c:14:6:traffic_apply	16	static

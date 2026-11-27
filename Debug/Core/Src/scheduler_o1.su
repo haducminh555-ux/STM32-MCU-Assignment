@@ -1,0 +1,9 @@
+sch_port.h:13:24:SCH_Lock	16	static,ignoring_inline_asm
+sch_port.h:20:20:SCH_Unlock	24	static,ignoring_inline_asm
+scheduler_o1.c:25:17:Get_New_Task_ID	4	static
+scheduler_o1.c:30:6:SCH_Init	16	static
+scheduler_o1.c:45:6:SCH_Update	4	static
+scheduler_o1.c:52:17:Insert	48	static
+scheduler_o1.c:94:10:SCH_Add_Task	32	static
+scheduler_o1.c:104:9:SCH_Delete_Task	32	static
+scheduler_o1.c:138:6:SCH_Dispatch_Tasks	24	static
